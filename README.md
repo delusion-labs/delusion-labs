@@ -1,27 +1,22 @@
 # Delusion Labs
 
 **Local-first Linux security, applied cryptography, and AI agent infrastructure in Rust.**  
-Maintained by **Frederico Fernando Murino Nogueira** · Italy · `delusionlaboratories@gmail.com`
+Web: [buttersauce.dev](https://buttersauce.dev) · Support: `support@buttersauce.dev` · Security: `security@buttersauce.dev`
 
 ---
 
-## Flagship Projects
+## Products & Open-Source Infrastructure
 
 | Project | Role | Stack & License |
 | --- | --- | --- |
-| [**Buttersauce**](https://github.com/delusion-labs/buttersauce) | Open-source local-first Linux AI coding workbench with Bubblewrap containment, fail-closed `LOCAL_ONLY=1`, Vision Firewall, and live 4-vector Burn Test (`57.3 MB` idle RSS, `100/100` module eval). | Rust · Tauri 2 · SQLite · `MIT OR Apache-2.0` |
-| [**Buttersauce Vault**](https://delusion-labs.github.io/buttersauce-vault-site/) | Local-first Linux credential broker for AI agents, MCP servers, and CLI tools: `_bsvault` separate-UID custody, phantom-token proxy, single-repo GitHub App `ghs_` minting, streamed secret scrubbing, Ed25519 paired approvals, and SHA-256 audit chain. | Rust · Bubblewrap `>= 0.12.0` · Tauri 2 · `MIT OR Apache-2.0` |
-| [**Technical & Forensics Dossier**](https://github.com/delusion-labs/technical-dossier) | Systems architecture, digital forensics (**CANONE** — *Legge 48/2008*, *ISO/IEC 27037* chain-of-custody), and public smart-contract security audits (**ENS v2** ERC-7579/4337, **GMTrade `gmx-solana`**, **dGoods**). | Applied Cryptography · Forensics · Auditing |
+| [**Buttersauce Vault**](https://buttersauce.dev) | Local-first Linux credential broker for AI agents, MCP servers, and CLI tools. Separate `_bsvault` UID custody, phantom-token proxy, single-repo GitHub App `ghs_` minting, streamed secret scrubbing, Ed25519 paired approvals, and SHA-256 audit chain. | Rust · Bubblewrap `>= 0.12.0` · Tauri 2 · `MIT OR Apache-2.0` |
+| [**Buttersauce IDE**](https://github.com/delusion-labs/buttersauce) | Open-source local-first Linux AI coding workbench with Bubblewrap containment, fail-closed `LOCAL_ONLY=1`, Vision Firewall, and live 4-vector Burn Test (`57.3 MB` idle RSS, `100/100` module eval). | Rust · Tauri 2 · SQLite · `MIT OR Apache-2.0` |
+| [**Technical & Security Dossier**](https://github.com/delusion-labs/technical-dossier) | Systems architecture, digital forensics (**CANONE**), and public smart-contract security audits (**ENS v2** ERC-7579/4337, **GMTrade `gmx-solana`**). | Applied Cryptography · Forensics · Auditing |
 
 ---
 
-## Security & Engineering Principles
+## Engineering Standards
 
-- **Zero theater, fail closed:** Enforce boundaries at the OS and wire layer (Unix UID separation, `bwrap --unshare-net`, canonicalized paths, single-repository GitHub App tokens) instead of prompt-level promises.
-- **Reproducible proof over marketing copy:** Publish real verification scripts, burn tests, live-daemon behavior, and explicit threat-model limits alongside every tool.
-- **Local-only custody:** Zero hosted vaults, zero telemetry phone-home, and always-free encrypted vault export/restore.
-
-## Contact & Security Disclosures
-
-- **Security advisories:** Use GitHub Private Vulnerability Reporting on the relevant repository or email `delusionlaboratories@gmail.com` (72-hour acknowledgment target).
-- **Website & live Vault preview:** [delusion-labs.github.io/buttersauce-vault-site](https://delusion-labs.github.io/buttersauce-vault-site/)
+- **Fail-closed OS boundaries:** Enforce isolation at the Unix UID, Bubblewrap namespace, and outbound TLS wire layer instead of relying on prompt rules.
+- **Reproducible proof:** Ship offline containment drills (`bsv drill`, `buttersauce-ctl burn-test`), reproducible benchmarks, and explicit threat-model boundaries with every release.
+- **Zero cloud custody:** No hosted secret vaults, no telemetry phone-home, and always-free encrypted vault export and restore.
